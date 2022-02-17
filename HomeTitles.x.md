@@ -1,0 +1,1 @@
+Welcome! HomeTitles.x is a ERC-271 based smart contract that is working to enable faster, seamless, trustless verification of home titles to enable more efficient transfers and outright title verification.
